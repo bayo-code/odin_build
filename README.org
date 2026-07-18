@@ -1,3 +1,5 @@
-# build_odin
+#+TITLE: build_odin
+#+DESCRIPTION: My personal Odin build system.
+#+AUTHOR: Adebayo Jagunmolu
 
 My small, personal build system/project structure for the Odin Programming Language. Still a work in progress.
