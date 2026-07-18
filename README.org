@@ -3,3 +3,17 @@
 #+AUTHOR: Adebayo Jagunmolu
 
 My small, personal build system/project structure for the Odin Programming Language. Still a work in progress.
+
+# How to Use
+From the root of the project, run:
+#+begin_src bash
+odin run build
+#+end_src
+
+This will execute the default run task, and will expect the code directory to be `src`. To customize the output, you can also pass extra parameters:
+
+#+begin_src bash
+odin run build -- -debug=true -action=run -src-dir=src
+#+end_src
+
+You can also pass `-action=build` to build the binary instead of running. It builds in debug mode by default. More arguments/parameters will be included in the future as needed.
