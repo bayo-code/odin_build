@@ -1,7 +1,16 @@
 package odin_build
 
-import "core:os"
-
 main :: proc() {
-    odin_build_run(os.args)
+    build_args: BuildArgs = {
+        mode = .exe,
+    }
+
+    project: Project = {
+        app_name = "build_app",
+        debug = true,
+        src_dir = "src",
+        build_args = build_args,
+    }
+
+    odin_build_run(project, build = false)
 }
